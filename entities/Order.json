@@ -1,0 +1,80 @@
+{
+  "name": "Order",
+  "type": "object",
+  "properties": {
+    "order_number": {
+      "type": "string"
+    },
+    "customer_email": {
+      "type": "string"
+    },
+    "customer_name": {
+      "type": "string"
+    },
+    "customer_phone": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "product_id": {
+            "type": "string"
+          },
+          "product_name": {
+            "type": "string"
+          },
+          "size": {
+            "type": "string"
+          },
+          "color": {
+            "type": "string"
+          },
+          "price": {
+            "type": "number"
+          },
+          "quantity": {
+            "type": "number"
+          }
+        }
+      }
+    },
+    "total_amount": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "confirmed",
+        "ready_for_pickup",
+        "collected",
+        "cancelled"
+      ],
+      "default": "pending"
+    },
+    "pickup_vendor_id": {
+      "type": "string"
+    },
+    "pickup_vendor_name": {
+      "type": "string"
+    },
+    "collection_code": {
+      "type": "string",
+      "description": "QR/code for pickup verification"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "reserve",
+        "online"
+      ],
+      "default": "reserve"
+    }
+  },
+  "required": [
+    "customer_email",
+    "total_amount"
+  ]
+}

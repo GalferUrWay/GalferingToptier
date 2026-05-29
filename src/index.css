@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Galfering Brand: Deep Black + Gold + Crimson */
+    --background: 0 0% 4%;
+    --foreground: 40 15% 92%;
+    --card: 0 0% 7%;
+    --card-foreground: 40 15% 92%;
+    --popover: 0 0% 7%;
+    --popover-foreground: 40 15% 92%;
+    --primary: 40 52% 55%;
+    --primary-foreground: 0 0% 5%;
+    --secondary: 0 0% 11%;
+    --secondary-foreground: 40 15% 85%;
+    --muted: 0 0% 11%;
+    --muted-foreground: 0 0% 50%;
+    --accent: 0 68% 31%;
+    --accent-foreground: 40 15% 92%;
+    --destructive: 0 68% 40%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 15%;
+    --input: 0 0% 13%;
+    --ring: 40 52% 55%;
+    --chart-1: 40 52% 55%;
+    --chart-2: 0 68% 31%;
+    --chart-3: 40 30% 65%;
+    --chart-4: 0 50% 50%;
+    --chart-5: 40 60% 40%;
+    --radius: 0.5rem;
+    --sidebar-background: 0 0% 3%;
+    --sidebar-foreground: 40 15% 88%;
+    --sidebar-primary: 40 52% 55%;
+    --sidebar-primary-foreground: 0 0% 5%;
+    --sidebar-accent: 0 0% 10%;
+    --sidebar-accent-foreground: 40 15% 88%;
+    --sidebar-border: 0 0% 14%;
+    --sidebar-ring: 40 52% 55%;
+  }
+
+  .dark {
+    --background: 0 0% 4%;
+    --foreground: 40 15% 92%;
+    --card: 0 0% 7%;
+    --card-foreground: 40 15% 92%;
+    --popover: 0 0% 7%;
+    --popover-foreground: 40 15% 92%;
+    --primary: 40 52% 55%;
+    --primary-foreground: 0 0% 5%;
+    --secondary: 0 0% 11%;
+    --secondary-foreground: 40 15% 85%;
+    --muted: 0 0% 11%;
+    --muted-foreground: 0 0% 50%;
+    --accent: 0 68% 31%;
+    --accent-foreground: 40 15% 92%;
+    --destructive: 0 68% 40%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 15%;
+    --input: 0 0% 13%;
+    --ring: 40 52% 55%;
+    --chart-1: 40 52% 55%;
+    --chart-2: 0 68% 31%;
+    --chart-3: 40 30% 65%;
+    --chart-4: 0 50% 50%;
+    --chart-5: 40 60% 40%;
+    --sidebar-background: 0 0% 3%;
+    --sidebar-foreground: 40 15% 88%;
+    --sidebar-primary: 40 52% 55%;
+    --sidebar-primary-foreground: 0 0% 5%;
+    --sidebar-accent: 0 0% 10%;
+    --sidebar-accent-foreground: 40 15% 88%;
+    --sidebar-border: 0 0% 14%;
+    --sidebar-ring: 40 52% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply dark;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+    background-color: #0a0a0a;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}

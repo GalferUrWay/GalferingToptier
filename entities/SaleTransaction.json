@@ -1,0 +1,64 @@
+{
+  "name": "SaleTransaction",
+  "type": "object",
+  "properties": {
+    "transaction_id": {
+      "type": "string"
+    },
+    "vendor_id": {
+      "type": "string"
+    },
+    "vendor_name": {
+      "type": "string"
+    },
+    "product_item_id": {
+      "type": "string"
+    },
+    "product_name": {
+      "type": "string"
+    },
+    "barcode": {
+      "type": "string"
+    },
+    "size": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string"
+    },
+    "sale_price": {
+      "type": "number"
+    },
+    "customer_email": {
+      "type": "string"
+    },
+    "customer_name": {
+      "type": "string"
+    },
+    "payment_method": {
+      "type": "string",
+      "enum": [
+        "cash",
+        "card",
+        "mobile",
+        "online"
+      ],
+      "default": "cash"
+    },
+    "is_voided": {
+      "type": "boolean",
+      "default": false
+    },
+    "void_reason": {
+      "type": "string"
+    },
+    "voided_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "vendor_id",
+    "sale_price"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Design",
+  "type": "object",
+  "properties": {
+    "customer_email": {
+      "type": "string"
+    },
+    "product_id": {
+      "type": "string"
+    },
+    "product_name": {
+      "type": "string"
+    },
+    "base_type": {
+      "type": "string",
+      "description": "t-shirt, hoodie, cap, etc."
+    },
+    "base_color": {
+      "type": "string",
+      "default": "black"
+    },
+    "front_canvas_json": {
+      "type": "string",
+      "description": "JSON serialized canvas state for front"
+    },
+    "back_canvas_json": {
+      "type": "string",
+      "description": "JSON serialized canvas state for back"
+    },
+    "front_preview_url": {
+      "type": "string"
+    },
+    "back_preview_url": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "saved",
+        "ordered"
+      ],
+      "default": "draft"
+    },
+    "price_add_on": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "base_type"
+  ]
+}

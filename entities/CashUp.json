@@ -1,0 +1,53 @@
+{
+  "name": "CashUp",
+  "type": "object",
+  "properties": {
+    "vendor_id": {
+      "type": "string"
+    },
+    "vendor_name": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string",
+      "format": "date"
+    },
+    "opening_stock": {
+      "type": "number"
+    },
+    "sold_count": {
+      "type": "number"
+    },
+    "voided_count": {
+      "type": "number"
+    },
+    "remaining_stock": {
+      "type": "number"
+    },
+    "expected_revenue": {
+      "type": "number"
+    },
+    "actual_revenue": {
+      "type": "number"
+    },
+    "variance": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "submitted",
+        "approved"
+      ],
+      "default": "pending"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "vendor_id",
+    "date"
+  ]
+}

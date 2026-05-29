@@ -1,0 +1,31 @@
+{
+  "name": "ProductMedia",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "description": "Reference to Product"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "image",
+        "video"
+      ],
+      "default": "image"
+    },
+    "url": {
+      "type": "string",
+      "description": "Public file URL (no compression)"
+    },
+    "position": {
+      "type": "number",
+      "description": "Display order (1 = main/first)",
+      "default": 1
+    }
+  },
+  "required": [
+    "product_id",
+    "url"
+  ]
+}

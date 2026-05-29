@@ -1,0 +1,56 @@
+{
+  "name": "ProductItem",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "description": "Reference to Product"
+    },
+    "product_name": {
+      "type": "string"
+    },
+    "barcode": {
+      "type": "string",
+      "description": "Unique barcode/QR code"
+    },
+    "size": {
+      "type": "string"
+    },
+    "color": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "warehouse",
+        "assigned",
+        "sold",
+        "returned",
+        "voided"
+      ],
+      "default": "warehouse"
+    },
+    "vendor_id": {
+      "type": "string",
+      "description": "Assigned vendor ID"
+    },
+    "vendor_name": {
+      "type": "string"
+    },
+    "assigned_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "sold_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sale_price": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "product_id",
+    "barcode"
+  ]
+}
